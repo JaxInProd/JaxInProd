@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Jaxon Penka, or JaxTheDevG008, a 14-year-old developer. I'm currently working on Dewen (local-first productivity platform) and Local In A Box (LIAB) (local-first integration and management).
+Hi, I'm Jaxon Penka, or JaxInProd, a 14-year-old developer. I'm currently working on Dewen (local-first productivity platform) and Local In A Box (LIAB) (local-first integration and management).
 
 
 ## 🌐 Socials:
